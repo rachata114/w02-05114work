@@ -1,0 +1,88 @@
+<!-- หน้านี้แสดงตัวอย่างการใช้งาน CSS ในการตกแต่งองค์ประกอบต่าง ๆ เช่น ปุ่ม กล่องเงา Checkbox Radio Button และการสร้างรูปทรง เพื่อศึกษาการออกแบบหน้าเว็บ -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>W04B</title>
+    <link rel="stylesheet" href="./cssw04/style.css">
+</head>
+<body>
+    <!-- Buttons -->
+    <button class="button-30" role="button">Button 30</button>
+    <button class="button-42" role="button">Button 42</button>
+    <button class="button-43" role="button">Button 43</button><br><br>
+
+    <!-- box shadows -->
+    <div class="box-shadow-1">684820500114</div><br><br>
+    <div class="box-shadow-2">684820500114</div><br><br>
+    <div class="box-shadow-3">684820500114</div><br><br>
+
+    <!-- Checkbox -->
+    <div class="checkbox-wrapper-25">
+    <input type="checkbox">
+    </div>
+    
+    <div class="checkbox-wrapper-24">
+    <input type="checkbox" id="check-24" name="check" value="" />
+    <label for="check-24">
+    <span><!-- This span is needed to create the "checkbox" element --></span>Checkbox
+    </label>
+    </div>
+
+    <div class="checkbox-wrapper-55">
+    <label class="rocker rocker-small">
+    <input type="checkbox">
+    <span class="switch-left">Yes</span>
+    <span class="switch-right">No</span>
+    </label>
+    </div>
+
+    <!-- radio -->
+    <div class="radio-wrapper-23">
+    <input id="example-23" type="radio" name="radio-examples">
+    <label for="example-23">
+    Option 23
+    <span class="emoji">🔥</span>
+    </label><br><br>
+    </div>
+
+     <div class="radio-wrapper-22">
+    <label class="radio-wrapper" for="example-22">
+    <input type="radio" class="radio-input" name="radio-examples" id="example-22" />
+    <span class="radio-tile">
+      <span class="radio-icon">
+        <svg xmlns="http://www.w3.org/2000/svg" width="192" height="192" fill="currentColor" viewBox="0 0 256 256">
+          <rect width="256" height="256" fill="none"></rect>
+          <polygon points="72 40 184 40 240 104 128 224 16 104 72 40" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="12"></polygon>
+          <polygon points="177.091 104 128 224 78.909 104 128 40 177.091 104" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="12"></polygon>
+          <line x1="16" y1="104" x2="240" y2="104" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="12"></line>
+        </svg>
+      </span>
+      <span class="radio-label">Sketch</span>
+     </span>
+     </label>
+    </div>
+
+   <div class="radio-wrapper-20">
+  <label for="example-20-1">
+    <input id="example-20-1" type="radio" name="radio-examples">
+    <span class="name">Tab 1</span>
+  </label>
+  <label for="example-20-2">
+    <input id="example-20-2" type="radio" name="radio-examples">
+    <span class="name">Tab 2</span>
+  </label><br><br>
+</div>
+
+<!-- Shapes -->
+<div class="triangle-left"></div>
+<div class="thick-arrow-down"></div><br>
+<div class="arrow-up"></div>
+
+
+
+
+
+</body>
+</html>

@@ -1,0 +1,60 @@
+<!-- หน้านี้สร้างหน้าแสดงสถานะ Loading โดยใช้ CSS Animation ทำให้วงกลมหมุนอย่างต่อเนื่อง พร้อมจัดข้อความและองค์ประกอบให้อยู่กึ่งกลางหน้าจอ -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"> 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+
+    <title>w04e</title> 
+
+    <style>
+
+        body{
+            display: flex;                         
+            flex-direction: column;                
+            justify-content: center;               
+            align-items: center;                   
+            height: 100vh;                         
+            margin: 0;                             
+            background: #f4f7fc;                   
+            font-family: Arial, sans-serif;        
+        }
+
+        h2{
+            font-style: italic;                        
+            font-weight: bold;                          
+            color: #f81a1a;                          
+            margin-bottom: 30px;                   
+        }
+
+        .loader{
+            width: 120px;                          
+            height: 120px;                         
+            border: 15px solid #030303;            
+            border-top: 15px solid #db3434;        
+            border-radius: 50%;                    
+            animation: spin 1.2s linear infinite;  
+            box-shadow: 0 0 20px rgba(0,0,0,.2);   
+        }
+
+        @keyframes spin{
+            0%{
+                transform: rotate(0deg);           
+            }
+
+            100%{
+                transform: rotate(360deg);         
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h2>Loading...</h2> 
+
+    <div class="loader"></div> 
+
+</body>
+</html>

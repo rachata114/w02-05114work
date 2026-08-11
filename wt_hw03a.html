@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>แบบฟอร์มประวัตินักศึกษา</title>
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>แบบฟอร์มประวัตินักศึกษา</h1>
+
+    <form>
+
+        <label for="firstname">ชื่อ</label><br>
+        <input type="text" id="firstname" name="firstname" placeholder="กรอกชื่อ"><br><br>
+
+        <label for="lastname">นามสกุล</label><br>
+        <input type="text" id="lastname" name="lastname" placeholder="กรอกนามสกุล"><br><br>
+
+        <label for="studentid">รหัสนักศึกษา</label><br>
+        <input type="text" id="studentid" name="studentid" placeholder="684XXXXXXXX"><br><br>
+
+        <label for="major">สาขา</label><br>
+        <input type="text" id="major" name="major" placeholder="กรอกสาขา"><br><br>
+
+        <label>เพศ</label><br>
+        <input type="radio" id="male" name="gender" value="ชาย">
+        <label for="male">ชาย</label>
+
+        <input type="radio" id="female" name="gender" value="หญิง">
+        <label for="female">หญิง</label><br><br>
+
+        <label>งานอดิเรก</label><br>
+        <input type="checkbox" id="game" name="hobby" value="เล่นเกม">
+        <label for="game">เล่นเกม</label>
+
+        <input type="checkbox" id="movie" name="hobby" value="ดูหนัง">
+        <label for="movie">ดูหนัง</label>
+
+        <input type="checkbox" id="music" name="hobby" value="ฟังเพลง">
+        <label for="music">ฟังเพลง</label><br><br>
+
+        <label for="address">ที่อยู่</label><br>
+        <textarea id="address" name="address" rows="4" cols="40"></textarea><br><br>
+
+        <input type="submit" value="บันทึกข้อมูล">
+        <input type="reset" value="ล้างข้อมูล">
+        
+    </form>
+
+</body>
+</html>

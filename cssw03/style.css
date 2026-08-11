@@ -1,0 +1,105 @@
+
+.container {
+    max-width: 800px; /* กว้างไม่เกิน 800px */
+}
+
+p {
+    font-size: 16px; /* ขนาดตัวอักษร */
+    line-height: 1.6; /* ระยะห่างระหว่างบรรทัด */
+    color: #2E4053; /* สีตัวอักษร */
+}
+
+.main-title {
+    color: #D81B60; /* สีตัวอักษร */
+    font-size: 60px; /* ขนาดตัวอักษร */
+    font-weight: bold; /* ตัวหนา */
+    text-align: center; /* จัดข้อความให้อยู่กึ่งกลาง */
+    font-family: Arial, sans-serif; /* ฟอนต์ */
+    margin: 20px 0; /* เว้นระยะด้านบนและล่าง */
+
+    text-shadow: 4px 4px 10px rgba(216, 27, 96, 0.35); /* เงาข้อความ */
+}
+
+.card-container {
+    max-width: 400px;
+    font-family: Arial, sans-serif;
+}
+
+
+.card-container-right {
+    max-width: 800px;
+    font-family: Arial, sans-serif;
+}
+
+.card-header {
+    background-color: #FF6F61; /* สีพื้นหลัง */
+    color: white; /* สีตัวอักษร */
+    text-align: center; /* จัดข้อความกึ่งกลาง */
+    padding: 20px; /* ระยะห่างด้านใน */
+    font-size: 24px; /* ขนาดตัวอักษร */
+    font-weight: bold; /* ตัวหนา */
+}
+
+.card-body {
+    display: flex; /* ใช้ Flexbox */
+    flex-direction: column; /* เรียงจากบนลงล่าง */
+}
+
+
+.box {
+    background-color: #B2EBF2; /* สีพื้นหลัง */
+    color: #263238; /* สีข้อความ */
+    padding: 15px; /* ระยะห่างด้านใน */
+    border-bottom: 1px solid white; /* เส้นแบ่ง */
+    font-size: 14px; /* ขนาดตัวอักษร */
+}
+
+.card-body-right {
+    display: flex; /* ใช้ Flexbox */
+    flex-direction: row; /* เรียงซ้ายไปขวา */
+}
+
+.box-right {
+    background-color: #C8E6C9; /* สีพื้นหลัง */
+    color: #1B5E20; /* สีข้อความ */
+    padding: 15px; /* ระยะห่างด้านใน */
+    flex: 1; /* แบ่งพื้นที่เท่ากัน */
+    border-right: 1px solid white; /* เส้นแบ่ง */
+    font-size: 14px; /* ขนาดตัวอักษร */
+}
+
+.box-right:last-child {
+    border-right: none;
+}
+
+.ct-title {
+    color: #D81B60; /* สีตัวอักษร */
+    font-size: 60px; /* ขนาดตัวอักษร */
+    font-weight: bold; /* ตัวหนา */
+    text-align: center; /* จัดข้อความให้อยู่กึ่งกลาง */
+    font-family: Arial, sans-serif; /* ฟอนต์ */
+
+    text-shadow: 4px 4px 10px rgba(216, 27, 96, 0.35); /* เงาข้อความ */
+}
+
+.gallery {
+    display: flex; /* เรียงรูปภาพแนวนอน */
+    gap: 15px; /* ระยะห่างระหว่างรูป */
+    padding: 20px; /* ระยะห่างจากขอบ */
+}
+
+.class-box {
+    width: 180px; /* ความกว้าง */
+    height: 250px; /* ความสูง */
+    object-fit: cover; /* ครอปรูปให้เต็มกรอบ */
+
+    border-radius: 12px; /* มุมโค้ง */
+
+    box-shadow: 0 4px 12px rgba(0, 150, 136, 0.35); /* เงา */
+
+    transition: transform 0.2s; /* ทำให้การเคลื่อนไหวลื่น */
+}
+
+.class-box:hover {
+    transform: translateY(-5px); /* รูปลอยขึ้น 5px */
+}
