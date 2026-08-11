@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Icon Application</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.0/css/all.min.css" integrity="sha512-ApSLB1Pd3/bZN8fWB/RG9YhN/7bd9Hkf3AGaE2mPfebjrxagjuBtx2GcgdqIlJkUzwylBo61r9Xa9NmgBI0swA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <style>
+        .container-bar{
+            position:fixed;
+            left:20px;
+            top:180px;
+            display:flex;
+            flex-direction:column;
+            justify-content:space-around;
+            align-items:center;
+            width:80px;
+            height:380px;
+            background:#ddd8ff;
+            border-radius:15px;
+        }
+
+        .icon-bar {
+            font-size:45px;
+            transition:.3s;
+            cursor:pointer;
+        }
+
+        .icon-bar:hover{
+            transform:translateX(20px);
+        }
+    
+    </style>
+</head>
+<body>
+    
+    <div class="container-bar">
+    <i class="fa-brands fa-square-instagram icon-bar" style="color: deeppink;"></i>
+    <i class="fa-brands fa-facebook-messenger icon-bar" style="color: blue;"></i>
+    <i class="fa-brands fa-line icon-bar" style="color: green;"></i>
+    <i class="fa-brands fa-facebook icon-bar" style="color: blue;"></i>
+    <i class="fa-brands fa-youtube icon-bar" style="color: red;"></i>
+    </div>
+</body>
+</html>
